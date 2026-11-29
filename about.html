@@ -47,7 +47,8 @@
 
     <section class="contact" id="contact">
       <h2>Contact</h2>
-      <form class="form" data-placeholder>
+      <form class="form" action="https://formspree.io/f/mrpqvodo" method="POST" data-formspree data-success="Thanks! Your message was sent.">
+        <input type="hidden" name="_subject" value="New message from your portfolio">
         <fieldset>
           <legend>Name</legend>
           <div class="row">
@@ -64,7 +65,7 @@
         <div>
           <label for="email">Email <span class="req">(required)</span></label>
           <input id="email" name="email" type="email" autocomplete="email" required>
-          <label class="check"><input type="checkbox" name="subscribe"> Sign up for news and updates</label>
+          <label class="check"><input type="checkbox" name="subscribe" value="yes"> Sign up for news and updates</label>
         </div>
         <div>
           <label for="subject">Subject <span class="req">(required)</span></label>

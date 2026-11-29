@@ -74,7 +74,7 @@ document.querySelectorAll("form[data-formspree]").forEach((form) => {
       });
       if (res.ok) {
         form.reset();
-        if (note) note.textContent = "Thanks for subscribing!";
+        if (note) note.textContent = form.dataset.success || "Thanks for subscribing!";
       } else {
         const data = await res.json().catch(() => ({}));
         const msg = data.errors ? data.errors.map((x) => x.message).join(", ") : "";
