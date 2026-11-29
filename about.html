@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Rachel Martin</title>
+  <meta name="description" content="About Rachel Martin, student journalist at Lynbrook High School.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Crimson+Pro:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">portfolio</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="writing.html">Writing</a>
+      <a href="photography.html">Photography</a>
+      <a href="graphics.html">Graphics</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page">
+      <h1 class="page-title">About me</h1>
+      <div class="about-grid">
+        <img src="images/site/about.jpg" alt="Rachel Martin standing outside classrooms at Lynbrook High School">
+        <p>My name is Rachel Martin and I’m a student journalist for the Epic at Lynbrook High School. I believe everyone has a unique story to tell, and listening to other peoples’ stories has always been fascinating to me. Being a student journalist gives me amazing opportunities to interview all kinds of people and work on improving my people skills and confidence. In this portfolio website, I included both works from the Epic and other works I’ve made for fun. Outside of journalism, I love all kinds of music. My current favorite artists are Bruce Springsteen, Vampire Weekend and Tori Amos.</p>
+      </div>
+
+      <div class="contact" id="contact">
+        <h2>Contact</h2>
+        <form class="form" data-placeholder>
+          <fieldset>
+            <legend class="group-label">Name</legend>
+            <div class="row">
+              <div>
+                <label for="first">First Name <span class="req">(required)</span></label>
+                <input id="first" name="first" type="text" autocomplete="given-name" required>
+              </div>
+              <div>
+                <label for="last">Last Name <span class="req">(required)</span></label>
+                <input id="last" name="last" type="text" autocomplete="family-name" required>
+              </div>
+            </div>
+          </fieldset>
+          <div>
+            <label for="email">Email <span class="req">(required)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label class="check"><input type="checkbox" name="subscribe"> Sign up for news and updates</label>
+          </div>
+          <div>
+            <label for="subject">Subject <span class="req">(required)</span></label>
+            <input id="subject" name="subject" type="text" required>
+          </div>
+          <div>
+            <label for="message">Message <span class="req">(required)</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button class="btn" type="submit">Submit</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="subscribe">
+        <h3>SUBSCRIBE</h3>
+        <p>Sign up with your email address to receive updates and exclusive stories</p>
+        <form data-placeholder>
+          <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required>
+          <button class="btn" type="submit">Sign Up</button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="writing.html">Articles</a>
+        <a href="graphics.html">Graphics</a>
+        <a href="photography.html">Photography</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+    <p class="footer-name">MARTIN</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
