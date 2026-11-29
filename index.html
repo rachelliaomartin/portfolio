@@ -4,71 +4,142 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rachel Martin — Student Journalist Portfolio</title>
-  <meta name="description" content="Portfolio of student journalist Rachel Martin: writing, photography and graphics.">
+  <meta name="description" content="Portfolio of student journalist Rachel Martin.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Crimson+Pro:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="s-front">
   <header class="site-header">
-    <a class="logo" href="index.html">portfolio</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="nav" id="site-nav" aria-label="Main">
-      <a href="writing.html">Writing</a>
-      <a href="photography.html">Photography</a>
-      <a href="graphics.html">Graphics</a>
-      <a href="about.html">About</a>
-    </nav>
+    <div class="wrap">
+      <div class="header-top">
+        <a class="nameplate" href="index.html">Rachel Martin<span class="stripe" aria-hidden="true"><i></i><i></i><i></i><i></i></span></a>
+        <div class="tagline"><strong>Student journalist</strong>The Epic · Lynbrook High School</div>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      </div>
+      <nav class="sections nav" id="site-nav" aria-label="Main">
+          <a href="index.html" data-s="front" aria-current="page">Home</a>
+          <a href="writing.html" data-s="writing">Writing</a>
+          <a href="photography.html" data-s="pictures">Photography</a>
+          <a href="graphics.html" data-s="graphics">Graphics</a>
+          <a href="about.html" data-s="about">About</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <h1>Rachel Martin</h1>
-      <p>Student journalist portfolio</p>
+  <main class="wrap">
+    <section class="front">
+      <article class="lead">
+        <a href="writing-bring-back-standardized-testing.html"><figure class="photo"><img src="images/writing/standardized-testing.jpg" alt="Illustration of a campus gate hung with UC banners reading ECS and GPA" loading="lazy"></figure></a>
+        <div class="lead-text">
+          <span class="label writing">Opinion</span>
+          <h1 class="headline h-xl"><a href="writing-bring-back-standardized-testing.html">Bring back standardized testing to college admissions</a></h1>
+          <p class="meta"><b>Rachel Martin</b> · November 2, 2026</p>
+          <p class="summary">On June 11, more than 3,000 University of California faculty members signed a letter calling for the reinstatement of standardized tests in applications. Although the SAT and ACT were phased out of UC applications in 2021, they are a necessary data point to ensure students are prepared for university-level academics, and should be required in…</p>
+          <a class="more" href="writing-bring-back-standardized-testing.html">Read the story →</a>
+        </div>
+      </article>
+      <aside class="rail">
+        <div class="top-list">
+          <h2>Top stories</h2>
+          <ol>
+              <li><div><a href="writing-finding-a-whole-person.html">Finding a whole person from two halves</a><span>Opinion · April 27, 2026</span></div></li>
+              <li><div><a href="writing-the-problem-with-performative-males.html">The problem with performative males</a><span>Opinion · November 3, 2025</span></div></li>
+              <li><div><a href="writing-why-people-should-be-like-lebron-james.html">Why people should be like LeBron James</a><span>Features · March 18, 2025</span></div></li>
+              <li><div><a href="writing-a-new-door.html">A new door</a><span>Features · February 18, 2026</span></div></li>
+          </ol>
+        </div>
+      </aside>
     </section>
 
-    <section class="select-works">
-      <div class="section-head">
-        <h2>Select Works</h2>
-        <a href="writing.html">View Work</a>
+    <section>
+      <div class="row-head writing"><h2>More writing</h2><a href="writing.html">All articles →</a></div>
+      <div class="cards">
+          <a class="card" href="writing-finding-a-whole-person.html" aria-label="Rachel in an NPR sweatshirt holding a printed group photo">
+            <figure class="photo"><img src="images/writing/whole-person.jpg" alt="Rachel in an NPR sweatshirt holding a printed group photo" class="wide" loading="lazy"></figure>
+            <h3 class="headline h-sm">Finding a whole person from two halves</h3><p class="meta">Opinion · April 27, 2026</p>
+          </a>
+          <a class="card" href="writing-the-problem-with-performative-males.html" aria-label="Collage of two students framed by colorful stars and photos">
+            <figure class="photo"><img src="images/writing/performative-males.jpg" alt="Collage of two students framed by colorful stars and photos" class="wide" loading="lazy"></figure>
+            <h3 class="headline h-sm">The problem with performative males</h3><p class="meta">Opinion · November 3, 2025</p>
+          </a>
+          <a class="card" href="writing-why-people-should-be-like-lebron-james.html" aria-label="Title card reading Why people should be like LeBron James">
+            <figure class="photo"><img src="images/writing/lebron-james.png" alt="Title card reading Why people should be like LeBron James" class="wide" loading="lazy"></figure>
+            <h3 class="headline h-sm">Why people should be like LeBron James</h3><p class="meta">Features · March 18, 2025</p>
+          </a>
+          <a class="card" href="writing-a-new-door.html" aria-label="Title card reading A new door">
+            <figure class="photo"><img src="images/writing/a-new-door.png" alt="Title card reading A new door" class="wide" loading="lazy"></figure>
+            <h3 class="headline h-sm">A new door</h3><p class="meta">Features · February 18, 2026</p>
+          </a>
       </div>
-      <div class="works-grid">
-        <a class="work-card" href="writing.html">
-          <img src="images/site/writing.jpg" alt="Reporter's notebook with handwritten story notes and a pencil">
-          <span>Writing</span>
-        </a>
-        <a class="work-card" href="photography.html">
-          <img src="images/site/photography.jpg" alt="Nikon camera on a desk in front of stacked books">
-          <span>Photography</span>
-        </a>
-        <a class="work-card" href="graphics.html">
-          <img src="images/site/graphics.jpg" alt="Tablet and stylus on a wooden table">
-          <span>Graphics</span>
-        </a>
+    </section>
+
+    <section>
+      <div class="row-head pictures"><h2>Photography</h2><a href="photography.html">All photos →</a></div>
+      <div class="cards">
+          <a class="card" href="photography.html" aria-label="Cross country runners crowd together for a celebratory selfie">
+            <figure class="photo"><img src="images/photography/photo-01.jpg" alt="Cross country runners crowd together for a celebratory selfie" loading="lazy"></figure>
+          </a>
+          <a class="card" href="photography.html" aria-label="Seniors pose inside a Class of 2027 Senior Sunrise frame">
+            <figure class="photo"><img src="images/photography/photo-09.jpg" alt="Seniors pose inside a Class of 2027 Senior Sunrise frame" loading="lazy"></figure>
+          </a>
+          <a class="card" href="photography.html" aria-label="Three students pose with green turtle shell props">
+            <figure class="photo"><img src="images/photography/photo-02.jpg" alt="Three students pose with green turtle shell props" loading="lazy"></figure>
+          </a>
+          <a class="card" href="photography.html" aria-label="A teacher smiles in a chair as students prepare an ice bucket">
+            <figure class="photo"><img src="images/photography/photo-08.jpg" alt="A teacher smiles in a chair as students prepare an ice bucket" loading="lazy"></figure>
+          </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="row-head graphics"><h2>Graphics</h2><a href="graphics.html">All graphics →</a></div>
+      <div class="cards">
+          <a class="card" href="graphics.html" aria-label="Illustrated cover for a review of Wuthering Heights">
+            <figure class="photo"><img src="images/graphics/wuthering-heights.jpg" alt="Illustrated cover for a review of Wuthering Heights" loading="lazy"></figure>
+          </a>
+          <a class="card" href="graphics.html" aria-label="Wooden mannequin dressed for the beach with a popsicle">
+            <figure class="photo"><img src="images/graphics/beach-mannequin.jpg" alt="Wooden mannequin dressed for the beach with a popsicle" loading="lazy"></figure>
+          </a>
+          <a class="card" href="graphics.html" aria-label="Illustration of a jelly shark">
+            <figure class="photo"><img src="images/graphics/design-2.png" alt="Illustration of a jelly shark" class="contain" loading="lazy"></figure>
+          </a>
+          <a class="card" href="graphics.html" aria-label="Lettering design reading Lynbrook Swim and Dive 2026">
+            <figure class="photo"><img src="images/graphics/design-3.png" alt="Lettering design reading Lynbrook Swim and Dive 2026" class="contain" loading="lazy"></figure>
+          </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-top">
-      <div class="subscribe">
-        <h3>SUBSCRIBE</h3>
-        <p>Sign up with your email address to receive updates and exclusive stories</p>
-        <form data-placeholder>
-          <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required>
-          <button class="btn" type="submit">Sign Up</button>
-          <p class="form-note" role="status"></p>
-        </form>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="subscribe">
+          <h3>Subscribe</h3>
+          <p>Sign up with your email address to receive updates and exclusive stories.</p>
+          <form data-placeholder>
+            <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
+            <button class="btn" type="submit">Sign Up</button>
+            <p class="form-note" role="status"></p>
+          </form>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="writing.html">Articles</a></li>
+            <li><a href="photography.html">Photography</a></li>
+            <li><a href="graphics.html">Graphics</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="about.html#contact">Contact</a></li>
+          </ul>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="writing.html">Articles</a>
-        <a href="graphics.html">Graphics</a>
-        <a href="photography.html">Photography</a>
-        <a href="about.html">About</a>
-      </nav>
+      <div class="colophon">
+        <span class="mini">Rachel Martin</span>
+        <span>© 2026 Rachel Martin · Writing, photography and graphics</span>
+      </div>
     </div>
-    <p class="footer-name">MARTIN</p>
   </footer>
 
   <script src="js/main.js"></script>
