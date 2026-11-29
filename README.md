@@ -4,7 +4,8 @@ Rachel Martin's student journalist portfolio, a static site hosted on GitHub Pag
 
 ## Pages
 - `index.html`: home (hero + Select Works)
-- `writing.html`: articles. To add a "Read More" link, add an `<a class="read-more" href="...">Read More</a>` under a post title.
+- `writing.html`: article list; each card links to its own `writing-*.html` article page
+- `writing-*.html`: one page per article (excerpts link to the full story on the LHS Epic website)
 - `photography.html`, `graphics.html`: image galleries (click an image to enlarge)
 - `about.html`: bio + contact form
 

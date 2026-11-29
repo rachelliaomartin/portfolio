@@ -164,18 +164,6 @@ a { color: inherit; }
   object-fit: cover;
 }
 
-.post-thumb--text {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8%;
-  text-align: center;
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: clamp(2rem, 4.6vw, 4.8rem);
-  line-height: 1.1;
-}
-.post-thumb--text.align-left { justify-content: flex-start; align-items: flex-start; padding-top: 10%; padding-left: 14%; text-align: left; }
 
 .post-date {
   margin: clamp(28px, 4vw, 56px) 0 clamp(20px, 3vw, 40px);
@@ -190,11 +178,46 @@ a { color: inherit; }
   line-height: 1.12;
 }
 
+.post-title a { text-decoration: none; }
+.post-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+.post-grid article > a:first-child img { transition: opacity 0.2s; }
+.post-grid article > a:first-child:hover img { opacity: 0.9; }
+
 .read-more {
   display: inline-block;
   margin-top: clamp(28px, 4vw, 56px);
   font-size: 1.15rem;
 }
+
+/* ---------- Article ---------- */
+.article { max-width: 860px; margin: 0 auto; }
+.article .back { font-size: 1.05rem; }
+.article .post-date { margin: 40px 0 16px; }
+.article-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: 1.05;
+}
+.byline { margin: 18px 0 40px; font-size: 1.1rem; }
+.article figure { margin: 0 0 40px; }
+.article figure img { width: 100%; }
+.article figcaption { margin-top: 10px; font-size: 1rem; font-style: italic; }
+.article-body { font-size: clamp(1.2rem, 1.6vw, 1.4rem); line-height: 1.65; }
+.article-body p { margin: 0 0 1.2em; }
+.article-body ol { padding-left: 1.3em; margin: 0 0 1.2em; }
+.article-body li p { margin: 0 0 0.8em; }
+.article-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--navy);
+  font-size: 1.1rem;
+}
+.article-pager .next { margin-left: auto; text-align: right; }
 
 /* ---------- Galleries ---------- */
 .gallery {
