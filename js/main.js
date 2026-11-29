@@ -56,9 +56,41 @@ if (gallery) {
   });
 }
 
-// Forms: GitHub Pages can't receive form submissions on its own.
-// To make them work, set the form's `action` to a form service URL
-// (for example Formspree) and remove the `data-placeholder` attribute.
+// Forms connected to Formspree: send in the background and show the result
+// in the form's note, so visitors stay on the page. Without JavaScript the
+// form still works and Formspree shows its own thank-you page.
+document.querySelectorAll("form[data-formspree]").forEach((form) => {
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const note = form.querySelector(".form-note");
+    const button = form.querySelector('button[type="submit"]');
+    if (button) button.disabled = true;
+    if (note) note.textContent = "Sending…";
+    try {
+      const res = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (res.ok) {
+        form.reset();
+        if (note) note.textContent = "Thanks for subscribing!";
+      } else {
+        const data = await res.json().catch(() => ({}));
+        const msg = data.errors ? data.errors.map((x) => x.message).join(", ") : "";
+        if (note) note.textContent = msg ? `Sorry, that didn't work: ${msg}` : "Sorry, that didn't work. Please try again.";
+      }
+    } catch {
+      if (note) note.textContent = "Sorry, that didn't work. Please check your connection and try again.";
+    } finally {
+      if (button) button.disabled = false;
+    }
+  });
+});
+
+// Forms that aren't connected yet. To connect one, give it an `action` URL
+// (for example a Formspree endpoint), `method="POST"` and `data-formspree`
+// instead of `data-placeholder`.
 document.querySelectorAll("form[data-placeholder]").forEach((form) => {
   form.addEventListener("submit", (e) => {
     e.preventDefault();

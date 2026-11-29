@@ -94,8 +94,9 @@
         <div class="subscribe">
           <h3>Subscribe</h3>
           <p>Sign up with your email address to receive updates and exclusive stories.</p>
-          <form data-placeholder>
-            <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
+          <form action="https://formspree.io/f/mjywdpeq" method="POST" data-formspree>
+            <input type="hidden" name="_subject" value="New portfolio subscriber">
+            <input type="email" name="email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
             <button class="btn" type="submit">Sign Up</button>
             <p class="form-note" role="status"></p>
           </form>
